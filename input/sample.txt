@@ -1,0 +1,5 @@
+Bonjour le monde
+Ceci est un exemple de fichier texte pour tester notre application WordCount.
+WordCount est un exemple classique pour apprendre MapReduce.
+MapReduce est un modèle de programmation puissant pour le traitement de données à grande échelle.
+Python est un excellent langage pour implémenter des algorithmes MapReduce.
